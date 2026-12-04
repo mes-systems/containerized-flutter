@@ -70,8 +70,8 @@ immutable release lines.
 <!-- BEGIN GENERATED SUPPORTED BASES -->
 | Base ID | Family | Version | Variant | Digest |
 | --- | --- | --- | --- | --- |
-| `ubuntu24.04` | ubuntu | 24.04 | default | `sha256:562111b88caa...` |
-| `ubuntu26.04` | ubuntu | 26.04 | default | `sha256:d66b366dac61...` |
+| `ubuntu24.04` | ubuntu | 24.04 | default | `sha256:168a88cc61bd...` |
+| `ubuntu26.04` | ubuntu | 26.04 | default | `sha256:a8417def3fc3...` |
 | `debian13` | debian | 13 | default | `sha256:3cda3ca472ce...` |
 | `debian13-slim` | debian | 13 | slim | `sha256:8aa5a7bf5a19...` |
 <!-- END GENERATED SUPPORTED BASES -->
