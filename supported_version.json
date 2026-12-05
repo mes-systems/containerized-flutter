@@ -28,11 +28,11 @@
       "archive_sha256": "25ed8c3c29d51a7353f2a944310b478af8214920639524b19c50a19e6c044c5a"
     },
     {
-      "version": "3.50.1",
+      "version": "3.50.2",
       "channel": "stable",
-      "revision": "ae9b586f34a8443573f82ef57c3bf914a908cbf7",
-      "archive": "stable/linux/flutter_linux_3.50.1-stable.tar.xz",
-      "archive_sha256": "4ad17fc8462fbcef2ba19ff4a78c0a16b7147fde1add8578e267ea62cdb92678"
+      "revision": "7ba05ddf9b7af365a5d690bd7c42718d74a17a75",
+      "archive": "stable/linux/flutter_linux_3.50.2-stable.tar.xz",
+      "archive_sha256": "7a625ddf6a3370342e36e9a8b81092150f02455457ba81a17286e1ad0fd71462"
     }
   ]
 }
