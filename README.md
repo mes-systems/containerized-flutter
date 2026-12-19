@@ -72,8 +72,8 @@ immutable release lines.
 | --- | --- | --- | --- | --- |
 | `ubuntu24.04` | ubuntu | 24.04 | default | `sha256:b70dd3c4c010...` |
 | `ubuntu26.04` | ubuntu | 26.04 | default | `sha256:a8417def3fc3...` |
-| `debian13` | debian | 13 | default | `sha256:3cda3ca472ce...` |
-| `debian13-slim` | debian | 13 | slim | `sha256:8aa5a7bf5a19...` |
+| `debian13` | debian | 13 | default | `sha256:a6a49c76a9f5...` |
+| `debian13-slim` | debian | 13 | slim | `sha256:353279db7fe2...` |
 <!-- END GENERATED SUPPORTED BASES -->
 
 Debian 13 default and Debian 13 Slim are supported.
