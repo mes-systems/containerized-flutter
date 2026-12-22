@@ -100,7 +100,7 @@ releases.
 | 3.41.9 | stable | `00b0c91f06209d9e4a41f71b7a512d6eb3b9c694` | `cf2631dde02570733921a530f47a96abe896b5e334682d2743c29530ea88bb2e` |
 | 3.44.9 | stable | `6b182d2c7585eba26d4edce0f97630effd256c33` | `a9120fa4a01048bdef438ddc3a2d4b7389662ea98a95db86eeaf10382bc4efcb` |
 | 3.47.9 | stable | `c197ca5199e9ee5661e865596c9c07294dfab51c` | `25ed8c3c29d51a7353f2a944310b478af8214920639524b19c50a19e6c044c5a` |
-| 3.50.3 | stable | `493b58a7f990b9f69491a0116208c713946ece77` | `2e33e549e2dc61593bad95296ca55da2bae072c2d84e9c010d80a982037364ce` |
+| 3.50.4 | stable | `fd84ba6db81a704a5cc59ea539c3ecc244c930b3` | `42e2c5ae1fb14b1653570b17d5f7b30d11cc3fb412d03e695ef8150bb8abf468` |
 <!-- END GENERATED SUPPORTED FLUTTER RELEASES -->
 
 The initial image target is Linux amd64 only.
